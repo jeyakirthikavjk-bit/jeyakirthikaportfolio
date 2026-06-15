@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jeya Kirthika V · Portfolio</title>
+  <meta name="description" content="Portfolio of Jeya Kirthika V – CSE Student, National Engineering College"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="loading">
+
+<!-- ══ LOADER ══ -->
+<div id="loader">
+  <div class="loader-core">
+    <svg viewBox="0 0 80 80" class="loader-svg">
+      <circle cx="40" cy="40" r="34" class="loader-track"/>
+      <circle cx="40" cy="40" r="34" class="loader-progress"/>
+    </svg>
+    <span class="loader-label">JK</span>
+  </div>
+</div>
+
+<!-- ══ SIDEBAR ══ -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-top">
+    <div class="sb-profile">
+      <div class="sb-avatar">
+        <span>JK</span>
+        <span class="sb-status"></span>
+      </div>
+      <div class="sb-info">
+        <p class="sb-name">Jeya Kirthika</p>
+        <p class="sb-role">CSE Student</p>
+      </div>
+    </div>
+  </div>
+
+  <nav class="sb-nav">
+    <a href="#" class="sb-link active" data-page="home">
+      <i class="fas fa-house"></i><span>Home</span>
+    </a>
+    <a href="#" class="sb-link" data-page="about">
+      <i class="fas fa-user"></i><span>About</span>
+    </a>
+    <a href="#" class="sb-link" data-page="skills">
+      <i class="fas fa-code"></i><span>Skills</span>
+    </a>
+    <a href="#" class="sb-link" data-page="projects">
+      <i class="fas fa-folder-open"></i><span>Projects</span>
+    </a>
+    <a href="#" class="sb-link" data-page="certificates">
+      <i class="fas fa-certificate"></i><span>Certificates</span>
+    </a>
+    <a href="#" class="sb-link" data-page="achievements">
+      <i class="fas fa-trophy"></i><span>Achievements</span>
+    </a>
+    <a href="#" class="sb-link" data-page="resume">
+      <i class="fas fa-file-lines"></i><span>Resume</span>
+    </a>
+    <a href="#" class="sb-link" data-page="contact">
+      <i class="fas fa-paper-plane"></i><span>Contact</span>
+    </a>
+  </nav>
+
+  <div class="sb-bottom">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <i class="fas fa-moon" id="themeIcon"></i>
+      <span id="themeLabel">Dark</span>
+    </button>
+    <div class="sb-socials">
+      <a href="https://github.com/jeyakirthikavjk-bit" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="mailto:Jeyakirthikavjk@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+</aside>
+
+<!-- ══ MOBILE TOPBAR ══ -->
+<header class="topbar" id="topbar">
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <span class="topbar-title"><span class="grad-text">JK</span> · <span id="topbarPage">Home</span></span>
+  <button class="theme-toggle-sm" id="themeToggleSm" aria-label="Toggle theme">
+    <i class="fas fa-moon" id="themeIconSm"></i>
+  </button>
+</header>
+
+<!-- ══ MAIN CONTENT ══ -->
+<main class="main" id="main">
+
+  <!-- ── HOME ── -->
+  <section class="page active" id="page-home">
+    <div class="page-inner">
+      <div class="home-hero">
+        <div class="home-hero-text">
+          <div class="home-greeting"><i class="fas fa-wave-square"></i> Welcome to my portfolio</div>
+          <h1 class="home-name">Jeya Kirthika <span class="grad-text">V</span></h1>
+          <p class="home-typing">
+            <span class="typing-static">I'm a </span>
+            <span class="typing-dynamic" id="typingEl"></span>
+            <span class="typing-cursor">|</span>
+          </p>
+          <p class="home-desc">
+            Computer Science Engineering Student at National Engineering College, Kovilpatti.<br/>
+            Building efficient software solutions · CGPA <strong>8.35</strong>
+          </p>
+          <div class="home-actions">
+            <button class="btn btn-primary" data-goto="projects"><i class="fas fa-rocket"></i> View Projects</button>
+            <button class="btn btn-outline" data-goto="contact"><i class="fas fa-paper-plane"></i> Hire Me</button>
+            <button class="btn btn-ghost" data-goto="resume"><i class="fas fa-download"></i> Resume</button>
+          </div>
+        </div>
+        <div class="home-hero-visual">
+          <div class="hv-ring-wrap">
+            <div class="hv-ring r1"></div>
+            <div class="hv-ring r2"></div>
+            <div class="hv-ring r3"></div>
+            <div class="hv-avatar">JK</div>
+          </div>
+          <div class="hv-badge hv-b1"><i class="fab fa-java"></i> Java</div>
+          <div class="hv-badge hv-b2"><i class="fab fa-js"></i> JS</div>
+          <div class="hv-badge hv-b3"><i class="fas fa-database"></i> DBMS</div>
+          <div class="hv-badge hv-b4"><i class="fas fa-code"></i> C++</div>
+        </div>
+      </div>
+
+      <!-- Stats row -->
+      <div class="home-stats">
+        <div class="stat-tile">
+          <div class="st-icon"><i class="fas fa-terminal"></i></div>
+          <div class="st-body">
+            <span class="st-num" data-target="1927">0</span>
+            <span class="st-label">Programs Solved</span>
+          </div>
+        </div>
+        <div class="stat-tile">
+          <div class="st-icon gold"><i class="fas fa-medal"></i></div>
+          <div class="st-body">
+            <span class="st-num" data-target="900">0</span>
+            <span class="st-label">SkillRack Medals</span>
+          </div>
+        </div>
+        <div class="stat-tile">
+          <div class="st-icon cyan"><i class="fas fa-certificate"></i></div>
+          <div class="st-body">
+            <span class="st-num" data-target="4">0</span>
+            <span class="st-label">NPTEL Certs</span>
+          </div>
+        </div>
+        <div class="stat-tile">
+          <div class="st-icon violet"><i class="fas fa-folder-open"></i></div>
+          <div class="st-body">
+            <span class="st-num" data-target="1">0</span>
+            <span class="st-label">Featured Projects</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick nav cards -->
+      <div class="quick-nav">
+        <button class="qn-card" data-goto="skills">
+          <i class="fas fa-code"></i>
+          <span>Skills</span>
+          <i class="fas fa-arrow-right qn-arrow"></i>
+        </button>
+        <button class="qn-card" data-goto="projects">
+          <i class="fas fa-folder-open"></i>
+          <span>Projects</span>
+          <i class="fas fa-arrow-right qn-arrow"></i>
+        </button>
+        <button class="qn-card" data-goto="certificates">
+          <i class="fas fa-certificate"></i>
+          <span>Certificates</span>
+          <i class="fas fa-arrow-right qn-arrow"></i>
+        </button>
+        <button class="qn-card" data-goto="contact">
+          <i class="fas fa-paper-plane"></i>
+          <span>Contact</span>
+          <i class="fas fa-arrow-right qn-arrow"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="page" id="page-about">
+    <div class="page-inner">
+      <div class="page-header">
+        <span class="page-eyebrow">Get to know me</span>
+        <h2>About <span class="grad-text">Me</span></h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-card glass">
+          <div class="about-avatar-wrap">
+            <div class="about-avatar-ring">
+              <div class="about-avatar">JK</div>
+            </div>
+            <div class="about-chip">
+              <i class="fas fa-map-marker-alt"></i> Tenkasi, Tamil Nadu
+            </div>
+          </div>
+          <div class="about-details">
+            <div class="ad-row"><i class="fas fa-graduation-cap"></i>
+              <div><span>Degree</span><p>B.E Computer Science Engineering</p></div>
+            </div>
+            <div class="ad-row"><i class="fas fa-university"></i>
+              <div><span>College</span><p>National Engineering College, Kovilpatti</p></div>
+            </div>
+            <div class="ad-row"><i class="fas fa-star"></i>
+              <div><span>CGPA</span><p>8.35 / 10</p></div>
+            </div>
+            <div class="ad-row"><i class="fas fa-calendar"></i>
+              <div><span>Year</span><p>3rd Year (2022 – Present)</p></div>
+            </div>
+            <div class="ad-row"><i class="fas fa-language"></i>
+              <div><span>Languages</span><p>Tamil · English</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text-block">
+          <h3>Hello! I'm <span class="grad-text">Jeya Kirthika</span></h3>
+          <p>A motivated Computer Science Engineering student with a strong interest in programming, problem solving, and software development. I'm passionate about building efficient and scalable solutions.</p>
+          <p>Skilled in C, C++, Java, Data Structures, Algorithms, DBMS, and Full Stack web technologies. I love learning emerging technologies and applying them to solve real-world problems.</p>
+          <p>My area of focus is <strong>Computational Intelligence</strong> — the intersection of intelligent systems, machine learning, and algorithmic thinking.</p>
+          <div class="about-highlights">
+            <div class="ah-pill"><i class="fas fa-brain"></i> Computational Intelligence</div>
+            <div class="ah-pill"><i class="fas fa-layer-group"></i> Full Stack Dev</div>
+            <div class="ah-pill"><i class="fas fa-sitemap"></i> Data Structures</div>
+            <div class="ah-pill"><i class="fas fa-database"></i> DBMS</div>
+          </div>
+          <div class="about-edu-timeline">
+            <h4>Education Timeline</h4>
+            <div class="edu-item">
+              <div class="edu-dot grad-bg"></div>
+              <div>
+                <strong>B.E Computer Science Engineering</strong>
+                <p>National Engineering College · 2022–Present · CGPA 8.35</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot cyan-bg"></div>
+              <div>
+                <strong>HSC (Class XII)</strong>
+                <p>ST Michael Girls HSS · 88%</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot violet-bg"></div>
+              <div>
+                <strong>SSLC (Class X)</strong>
+                <p>ST Michael Girls HSS · 80.2%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="page" id="page-skills">
+    <div class="page-inner">
+      <div class="page-header">
+        <span class="page-eyebrow">What I work with</span>
+        <h2>Technical <span class="grad-text">Skills</span></h2>
+      </div>
+      <div class="skills-categories">
+        <div class="skill-cat">
+          <h4 class="sc-title"><i class="fas fa-code"></i> Programming Languages</h4>
+          <div class="skills-grid">
+            <div class="skill-card" data-pct="88">
+              <div class="sk-icon c-lang"><i class="fas fa-code"></i></div>
+              <span class="sk-name">C</span>
+              <div class="sk-bar"><div class="sk-fill" style="--p:88%"></div></div>
+              <span class="sk-pct">88%</span>
+            </div>
+            <div class="skill-card" data-pct="84">
+              <div class="sk-icon cpp-lang"><i class="fas fa-code"></i></div>
+              <span class="sk-name">C++</span>
+              <div class="sk-bar"><div class="sk-fill" style="--p:84%"></div></div>
+              <span class="sk-pct">84%</span>
+            </div>
+            <div class="skill-card" data-pct="82">
+              <div class="sk-icon java-lang"><i class="fab fa-java"></i></div>
+              <span class="sk-name">Java</span>
+              <div class="sk-bar"><div class="sk-fill" style="--p:82%"></div></div>
+              <span class="sk-pct">82%</span>
+            </div>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h4 class="sc-title"><i class="fas fa-globe"></i> Web Technologies</h4>
+          <div class="skills-grid">
+            <div class="skill-card" data-pct="90">
+              <div class="sk-icon html-lang"><i class="fab fa-html5"></i></div>
+              <span class="sk-name">HTML</span>
+              <div class="sk-bar"><div class="sk-fill" style="--p:90%"></div></div>
+              <span class="sk-pct">90%</span>
+            </div>
+            <div class="skill-card" data-pct="85">
+              <div class="sk-icon css-lang"><i class="fab fa-css3-alt"></i></div>
+              <span class="sk-name">CSS</span>
+              <div class="sk-bar"><div class="sk-fill" style="--p:85%"></div></div>
+              <span class="sk-pct">85%</span>
+            </div>
+            <div class="skill-card" data-pct="78">
+              <div class="sk-icon js-lang"><i class="fab fa-js"></i></div>
+              <span class="sk-name">JavaScript</span>
+              <div class="sk-bar"><div class="sk-fill" style="--p:78%"></div></div>
+              <span class="sk-pct">78%</span>
+            </div>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h4 class="sc-title"><i class="fas fa-layer-group"></i> Core CS</h4>
+          <div class="skills-grid">
+            <div class="skill-card" data-pct="86">
+              <div class="sk-icon db-lang"><i class="fas fa-database"></i></div>
+              <span class="sk-name">DBMS</span>
+              <div class="sk-bar"><div class="sk-fill" style="--p:86%"></div></div>
+              <span class="sk-pct">86%</span>
+            </div>
+            <div class="skill-card" data-pct="85">
+              <div class="sk-icon ds-lang"><i class="fas fa-project-diagram"></i></div>
+              <span class="sk-name">Data Structures</span>
+              <div class="sk-bar"><div class="sk-fill" style="--p:85%"></div></div>
+              <span class="sk-pct">85%</span>
+            </div>
+            <div class="skill-card" data-pct="80">
+              <div class="sk-icon git-lang"><i class="fab fa-git-alt"></i></div>
+              <span class="sk-name">Git / GitHub</span>
+              <div class="sk-bar"><div class="sk-fill" style="--p:80%"></div></div>
+              <span class="sk-pct">80%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="interest-block">
+        <div class="ib-label">Area of Interest</div>
+        <div class="ib-chip"><i class="fas fa-microchip"></i> Computational Intelligence</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="page" id="page-projects">
+    <div class="page-inner">
+      <div class="page-header">
+        <span class="page-eyebrow">What I've built</span>
+        <h2>Featured <span class="grad-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+        <!-- Project Card -->
+        <div class="proj-card" id="proj-insurance">
+          <div class="proj-img">
+            <div class="proj-img-inner">
+              <div class="proj-mock">
+                <div class="pm-bar"><span></span><span></span><span></span></div>
+                <div class="pm-content">
+                  <div class="pm-sidebar"></div>
+                  <div class="pm-main">
+                    <div class="pm-row"></div>
+                    <div class="pm-row short"></div>
+                    <div class="pm-cards">
+                      <div class="pm-card"></div>
+                      <div class="pm-card"></div>
+                      <div class="pm-card"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="proj-featured-badge"><i class="fas fa-star"></i> Featured</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta">
+              <span class="proj-year">2024</span>
+              <span class="proj-type">Web Application</span>
+            </div>
+            <h3 class="proj-title">Insurance Policy Management System</h3>
+            <p class="proj-desc">A web-based insurance policy management system that helps manage insurance policies, customer records, policy information and insurance-related operations efficiently.</p>
+            <div class="proj-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Database</span>
+            </div>
+            <div class="proj-actions">
+              <a href="https://github.com/jeyakirthikavjk-bit/insurance-policy" target="_blank" class="btn btn-outline btn-sm"><i class="fab fa-github"></i> GitHub</a>
+              <button class="btn btn-primary btn-sm" onclick="openProjectModal()"><i class="fas fa-eye"></i> View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Water Source Project -->
+        <div class="proj-card">
+          <div class="proj-img">
+            <div class="proj-img-inner map-theme">
+              <div class="proj-mock map-mock">
+                <div class="pm-bar"><span></span><span></span><span></span></div>
+                <div class="map-visual">
+                  <div class="map-pin p1"></div>
+                  <div class="map-pin p2"></div>
+                  <div class="map-pin p3"></div>
+                  <div class="map-grid"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta">
+              <span class="proj-year">2024</span>
+              <span class="proj-type">Geospatial</span>
+            </div>
+            <h3 class="proj-title">Water Source & Quality Mapping</h3>
+            <p class="proj-desc">Mapped water resources and quality in Tirunelveli District using geospatial analysis. Identified potable water sources and polluted regions for FOSSEE Geospatial Mapathon.</p>
+            <div class="proj-tech">
+              <span>FOSSEE</span><span>Geospatial</span><span>GIS</span><span>Data Analysis</span>
+            </div>
+            <div class="proj-actions">
+              <a href="https://github.com/jeyakirthikavjk-bit" target="_blank" class="btn btn-outline btn-sm"><i class="fab fa-github"></i> GitHub</a>
+              <span class="proj-award"><i class="fas fa-trophy"></i> Notable Participant</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="github-cta">
+        <i class="fab fa-github"></i>
+        <p>More projects on GitHub</p>
+        <a href="https://github.com/jeyakirthikavjk-bit" target="_blank" class="btn btn-primary">
+          <i class="fab fa-github"></i> Visit GitHub Profile
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATES ── -->
+  <section class="page" id="page-certificates">
+    <div class="page-inner">
+      <div class="page-header">
+        <span class="page-eyebrow">My credentials</span>
+        <h2>Certificates &amp; <span class="grad-text">Courses</span></h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card" onclick="openCertModal('nptel1')">
+          <div class="cert-ribbon nptel">NPTEL</div>
+          <div class="cert-icon-wrap"><i class="fas fa-language"></i></div>
+          <div class="cert-body">
+            <h4>Technical English</h4>
+            <p>Communication &amp; Professional Writing</p>
+            <div class="cert-footer">
+              <div class="cert-score">
+                <div class="score-ring" data-score="68">
+                  <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" class="ring-bg"/><circle cx="18" cy="18" r="15.9" class="ring-fill" style="--dash:68"/></svg>
+                  <span>68%</span>
+                </div>
+              </div>
+              <span class="cert-grade elite">Elite</span>
+            </div>
+          </div>
+          <div class="cert-hover-overlay"><i class="fas fa-eye"></i> Preview</div>
+        </div>
+
+        <div class="cert-card" onclick="openCertModal('nptel2')">
+          <div class="cert-ribbon nptel">NPTEL</div>
+          <div class="cert-icon-wrap"><i class="fas fa-laptop-code"></i></div>
+          <div class="cert-body">
+            <h4>Joy of Computing</h4>
+            <p>Python Programming Fundamentals</p>
+            <div class="cert-footer">
+              <div class="cert-score">
+                <div class="score-ring" data-score="72">
+                  <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" class="ring-bg"/><circle cx="18" cy="18" r="15.9" class="ring-fill" style="--dash:72"/></svg>
+                  <span>72%</span>
+                </div>
+              </div>
+              <span class="cert-grade elite">Elite</span>
+            </div>
+          </div>
+          <div class="cert-hover-overlay"><i class="fas fa-eye"></i> Preview</div>
+        </div>
+
+        <div class="cert-card" onclick="openCertModal('nptel3')">
+          <div class="cert-ribbon nptel">NPTEL</div>
+          <div class="cert-icon-wrap"><i class="fas fa-cloud"></i></div>
+          <div class="cert-body">
+            <h4>Cloud Computing</h4>
+            <p>Cloud Architecture &amp; Services</p>
+            <div class="cert-footer">
+              <div class="cert-score">
+                <div class="score-ring" data-score="55">
+                  <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" class="ring-bg"/><circle cx="18" cy="18" r="15.9" class="ring-fill" style="--dash:55"/></svg>
+                  <span>55%</span>
+                </div>
+              </div>
+              <span class="cert-grade certified">Certified</span>
+            </div>
+          </div>
+          <div class="cert-hover-overlay"><i class="fas fa-eye"></i> Preview</div>
+        </div>
+
+        <div class="cert-card" onclick="openCertModal('nptel4')">
+          <div class="cert-ribbon nptel">NPTEL</div>
+          <div class="cert-icon-wrap"><i class="fas fa-wifi"></i></div>
+          <div class="cert-body">
+            <h4>Introduction to IoT</h4>
+            <p>Internet of Things Fundamentals</p>
+            <div class="cert-footer">
+              <div class="cert-score">
+                <div class="score-ring" data-score="72">
+                  <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" class="ring-bg"/><circle cx="18" cy="18" r="15.9" class="ring-fill" style="--dash:72"/></svg>
+                  <span>72%</span>
+                </div>
+              </div>
+              <span class="cert-grade elite">Elite</span>
+            </div>
+          </div>
+          <div class="cert-hover-overlay"><i class="fas fa-eye"></i> Preview</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ACHIEVEMENTS ── -->
+  <section class="page" id="page-achievements">
+    <div class="page-inner">
+      <div class="page-header">
+        <span class="page-eyebrow">Recognition &amp; milestones</span>
+        <h2>Achieve<span class="grad-text">ments</span></h2>
+      </div>
+      <div class="achievements-layout">
+        <div class="achieve-card big glass">
+          <div class="ac-icon gold-icon"><i class="fas fa-map-marked-alt"></i></div>
+          <div class="ac-content">
+            <h3>FOSSEE Geospatial Mapathon</h3>
+            <span class="ac-badge badge-gold">Notable Participant</span>
+            <p>Participated in the prestigious FOSSEE Geospatial Mapathon — mapped water resources and water quality in Tirunelveli District using geospatial analysis. Identified potable water sources and pollution zones.</p>
+            <div class="ac-meta">
+              <span><i class="fas fa-map"></i> Theme: Water Source &amp; Quality Mapping</span>
+              <span><i class="fas fa-location-dot"></i> District: Tirunelveli</span>
+              <span><i class="fas fa-tag"></i> Category: Geostatistics / Groundwater</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="achieve-card glass">
+          <div class="ac-icon violet-icon"><i class="fas fa-terminal"></i></div>
+          <div class="ac-content">
+            <h3>SkillRack Performance</h3>
+            <span class="ac-badge badge-violet">Competitive Coder</span>
+            <p>Consistent performance on SkillRack platform through daily problem-solving across DSA, algorithms, and programming challenges.</p>
+            <div class="skillrack-mini">
+              <div class="srm-stat">
+                <span class="srm-num">1927</span>
+                <span>Programs Solved</span>
+              </div>
+              <div class="srm-divider"></div>
+              <div class="srm-stat">
+                <span class="srm-num">900</span>
+                <span>Medals Earned</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="achieve-card glass">
+          <div class="ac-icon cyan-icon"><i class="fas fa-droplet"></i></div>
+          <div class="ac-content">
+            <h3>Water Resource Mapping</h3>
+            <span class="ac-badge badge-cyan">Research Project</span>
+            <p>Geospatial analysis project focused on mapping water availability and quality in Tirunelveli District — contributing to groundwater resource identification.</p>
+            <div class="ac-meta">
+              <span><i class="fas fa-chart-line"></i> Geostatistics analysis</span>
+              <span><i class="fas fa-tint"></i> Groundwater mapping</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RESUME ── -->
+  <section class="page" id="page-resume">
+    <div class="page-inner">
+      <div class="page-header">
+        <span class="page-eyebrow">My credentials</span>
+        <h2>My <span class="grad-text">Resume</span></h2>
+      </div>
+      <div class="resume-layout">
+        <div class="resume-actions glass">
+          <div class="ra-icon"><i class="fas fa-file-lines"></i></div>
+          <h3>Jeya Kirthika V</h3>
+          <p>Computer Science Engineering Student</p>
+          <div class="ra-btns">
+            <a href="resume.pdf" target="_blank" class="btn btn-primary"><i class="fas fa-eye"></i> View Resume</a>
+            <a href="resume.pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Download PDF</a>
+          </div>
+        </div>
+        <div class="resume-preview glass">
+          <div class="rp-header"><i class="fas fa-file-pdf"></i> Resume Preview</div>
+          <div class="rp-doc">
+            <div class="rpd-name">Jeya Kirthika V</div>
+            <div class="rpd-role">B.E Computer Science Engineering</div>
+            <div class="rpd-org">National Engineering College, Kovilpatti · CGPA 8.35</div>
+            <div class="rpd-divider"></div>
+            <div class="rpd-section">
+              <div class="rpd-sh">Education</div>
+              <div class="rpd-item">B.E CSE · National Engineering College · 2022–Present · 8.35</div>
+              <div class="rpd-item">HSC · ST Michael Girls HSS · 88%</div>
+              <div class="rpd-item">SSLC · ST Michael Girls HSS · 80.2%</div>
+            </div>
+            <div class="rpd-section">
+              <div class="rpd-sh">Skills</div>
+              <div class="rpd-tags">
+                <span>C</span><span>C++</span><span>Java</span><span>HTML</span>
+                <span>CSS</span><span>JavaScript</span><span>DBMS</span><span>Git</span>
+              </div>
+            </div>
+            <div class="rpd-section">
+              <div class="rpd-sh">Projects</div>
+              <div class="rpd-item">Insurance Policy Management System · HTML, CSS, JS, Database</div>
+              <div class="rpd-item">Water Source &amp; Quality Mapping · FOSSEE Mapathon</div>
+            </div>
+            <div class="rpd-section">
+              <div class="rpd-sh">Certifications</div>
+              <div class="rpd-item">NPTEL Technical English – Elite (68%)</div>
+              <div class="rpd-item">NPTEL Joy of Computing – Elite (72%)</div>
+              <div class="rpd-item">NPTEL Cloud Computing | NPTEL Introduction to IoT (72%)</div>
+            </div>
+            <div class="rp-watermark">Add your resume.pdf to the project folder to enable PDF embed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="page" id="page-contact">
+    <div class="page-inner">
+      <div class="page-header">
+        <span class="page-eyebrow">Let's connect</span>
+        <h2>Get In <span class="grad-text">Touch</span></h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <p class="ci-intro">Open to internships, collaborations, and interesting problems. Reach out!</p>
+          <div class="ci-items">
+            <div class="ci-item">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span>Email</span>
+                <p>Jeyakirthikavjk@gmail.com</p>
+                <button class="copy-btn" onclick="copyEmail()"><i class="fas fa-copy"></i> Copy</button>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span>Phone</span>
+                <p>+91 9363618684</p>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <span>Location</span>
+                <p>Tenkasi, Tamil Nadu, India</p>
+              </div>
+            </div>
+          </div>
+          <div class="ci-links">
+            <a href="https://github.com/jeyakirthikavjk-bit" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i> GitHub Profile</a>
+            <a href="mailto:Jeyakirthikavjk@gmail.com" class="btn btn-outline"><i class="fas fa-envelope"></i> Send Email</a>
+          </div>
+        </div>
+        <div class="contact-form glass">
+          <div class="cf-group">
+            <label>Your Name</label>
+            <input type="text" id="cf-name" placeholder="Enter your name"/>
+          </div>
+          <div class="cf-group">
+            <label>Email Address</label>
+            <input type="email" id="cf-email" placeholder="your@email.com"/>
+          </div>
+          <div class="cf-group">
+            <label>Subject</label>
+            <input type="text" id="cf-subject" placeholder="What's this about?"/>
+          </div>
+          <div class="cf-group">
+            <label>Message</label>
+            <textarea id="cf-msg" rows="5" placeholder="Write your message..."></textarea>
+          </div>
+          <button class="btn btn-primary btn-full" id="cf-send">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="cf-note" id="cf-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══ PROJECT MODAL ══ -->
+<div class="modal-overlay" id="projectModal" onclick="closeProjectModal(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeProjectModal()"><i class="fas fa-xmark"></i></button>
+    <div class="modal-content">
+      <div class="modal-tag">Featured Project</div>
+      <h2>Insurance Policy Management System</h2>
+      <div class="modal-section">
+        <h4><i class="fas fa-info-circle"></i> Overview</h4>
+        <p>A comprehensive web-based insurance policy management system designed to streamline the process of managing insurance policies, customer records, and policy-related operations. Built to demonstrate full-stack web development capabilities with a focus on clean UI and efficient data management.</p>
+      </div>
+      <div class="modal-section">
+        <h4><i class="fas fa-list-check"></i> Key Features</h4>
+        <ul class="modal-features">
+          <li><i class="fas fa-check"></i> Policy registration and management</li>
+          <li><i class="fas fa-check"></i> Customer records and profiles</li>
+          <li><i class="fas fa-check"></i> Premium calculation and tracking</li>
+          <li><i class="fas fa-check"></i> Policy renewal and expiry alerts</li>
+          <li><i class="fas fa-check"></i> Search and filter functionality</li>
+          <li><i class="fas fa-check"></i> Responsive dashboard interface</li>
+        </ul>
+      </div>
+      <div class="modal-section">
+        <h4><i class="fas fa-code"></i> Technologies Used</h4>
+        <div class="modal-tech">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Database</span>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <a href="https://github.com/jeyakirthikavjk-bit/insurance-policy" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub Repository</a>
+        <a href="https://github.com/jeyakirthikavjk-bit" target="_blank" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> GitHub Profile</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CERT MODAL ══ -->
+<div class="modal-overlay" id="certModal" onclick="closeCertModal(event)">
+  <div class="modal-box cert-modal-box">
+    <button class="modal-close" onclick="closeCertModal()"><i class="fas fa-xmark"></i></button>
+    <div class="modal-content" id="certModalContent"></div>
+  </div>
+</div>
+
+<!-- ══ TOAST ══ -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
